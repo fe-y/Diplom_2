@@ -1,0 +1,117 @@
+{
+  "uid" : "fea85dcfc5297c9b",
+  "name" : "Get all ingredients",
+  "fullName" : "ru.yandex.praktikum.order.OrderGetTest.getAllIngredients",
+  "historyId" : "1a8c3a11c59a71be3f85b34106f9b675",
+  "time" : {
+    "start" : 1760351270354,
+    "stop" : 1760351270773,
+    "duration" : 419
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Send GET request to /api/ingredients",
+      "time" : {
+        "start" : 1760351270354,
+        "stop" : 1760351270530,
+        "duration" : 176
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send GET request to /api/ingredients",
+      "time" : {
+        "start" : 1760351270542,
+        "stop" : 1760351270737,
+        "duration" : 195
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "hasContent" : true,
+    "stepsCount" : 2
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.yandex.praktikum.order"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.yandex.praktikum.order.OrderGetTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "getAllIngredients"
+  }, {
+    "name" : "suite",
+    "value" : "ru.yandex.praktikum.order.OrderGetTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-62ITVCT"
+  }, {
+    "name" : "thread",
+    "value" : "2440@DESKTOP-62ITVCT.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "epic",
+    "value" : "Get order and ingredients"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "f4a089fc6a0d1bd3",
+      "status" : "broken",
+      "statusDetails" : "stellarburgers.nomoreparties.site",
+      "time" : {
+        "start" : 1760350304541,
+        "stop" : 1760350304556,
+        "duration" : 15
+      }
+    }, {
+      "uid" : "4fc1f6dd9bb796d1",
+      "status" : "broken",
+      "statusDetails" : "stellarburgers.nomoreparties.site",
+      "time" : {
+        "start" : 1760122904080,
+        "stop" : 1760122904090,
+        "duration" : 10
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "fea85dcfc5297c9b.json",
+  "parameterValues" : [ ]
+}

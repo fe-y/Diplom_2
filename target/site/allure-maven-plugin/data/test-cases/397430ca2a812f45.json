@@ -1,0 +1,201 @@
+{
+  "uid" : "397430ca2a812f45",
+  "name" : "Update user by authorization",
+  "fullName" : "ru.yandex.praktikum.user.UserUpdateTest.updateUserByAuthorization",
+  "historyId" : "76ea87a71043141c8559b299329e85c9",
+  "time" : {
+    "start" : 1760351281507,
+    "stop" : 1760351283051,
+    "duration" : 1544
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Send POST request to /api/auth/register",
+      "time" : {
+        "start" : 1760351281509,
+        "stop" : 1760351281801,
+        "duration" : 292
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "User(email=cutgcrax@yandex.ru, password=wDoReiaM, name=CUtGCRaX)"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send POST request to /api/auth/login",
+      "time" : {
+        "start" : 1760351281809,
+        "stop" : 1760351282103,
+        "duration" : 294
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "User(email=cutgcrax@yandex.ru, password=wDoReiaM, name=CUtGCRaX)"
+      }, {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZWNkNDMyODJkN2VkMDAxYzUyZjc2YyIsImlhdCI6MTc2MDM1MTI4MiwiZXhwIjoxNzYwMzUyNDgyfQ.NNN9aQHlncJdJc2ucHj4Ry7zm1cbC6hPCyIP9yGhamM"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send PATCH request to /api/auth/user",
+      "time" : {
+        "start" : 1760351282106,
+        "stop" : 1760351282385,
+        "duration" : 279
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "User(email=yvpdjfzr@yandex.ru, password=kRRRhFrK, name=YVpdJFzR)"
+      }, {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZWNkNDMyODJkN2VkMDAxYzUyZjc2YyIsImlhdCI6MTc2MDM1MTI4MiwiZXhwIjoxNzYwMzUyNDgyfQ.NNN9aQHlncJdJc2ucHj4Ry7zm1cbC6hPCyIP9yGhamM"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send DELETE request to /api/auth/user",
+      "time" : {
+        "start" : 1760351282392,
+        "stop" : 1760351283051,
+        "duration" : 659
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZWNkNDMyODJkN2VkMDAxYzUyZjc2YyIsImlhdCI6MTc2MDM1MTI4MiwiZXhwIjoxNzYwMzUyNDgyfQ.NNN9aQHlncJdJc2ucHj4Ry7zm1cbC6hPCyIP9yGhamM"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "91da3aa4e52c3cfa",
+      "name" : "Email : ",
+      "source" : "91da3aa4e52c3cfa.txt",
+      "type" : "text/plain",
+      "size" : 18
+    }, {
+      "uid" : "22eef647862bd6a4",
+      "name" : "Password : ",
+      "source" : "22eef647862bd6a4.txt",
+      "type" : "text/plain",
+      "size" : 8
+    }, {
+      "uid" : "e7cecb76af10ecd3",
+      "name" : "Name : ",
+      "source" : "e7cecb76af10ecd3.txt",
+      "type" : "text/plain",
+      "size" : 8
+    }, {
+      "uid" : "da70baa967dbb6eb",
+      "name" : "Email : ",
+      "source" : "da70baa967dbb6eb.txt",
+      "type" : "text/plain",
+      "size" : 18
+    }, {
+      "uid" : "a5c8f79d9f43ee5a",
+      "name" : "Password : ",
+      "source" : "a5c8f79d9f43ee5a.txt",
+      "type" : "text/plain",
+      "size" : 8
+    }, {
+      "uid" : "1868f1ec5447100c",
+      "name" : "Name : ",
+      "source" : "1868f1ec5447100c.txt",
+      "type" : "text/plain",
+      "size" : 8
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 6,
+    "hasContent" : true,
+    "stepsCount" : 4
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.yandex.praktikum.user"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.yandex.praktikum.user.UserUpdateTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "updateUserByAuthorization"
+  }, {
+    "name" : "suite",
+    "value" : "ru.yandex.praktikum.user.UserUpdateTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-62ITVCT"
+  }, {
+    "name" : "thread",
+    "value" : "2440@DESKTOP-62ITVCT.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "epic",
+    "value" : "Update user"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "b43f4cd42d3daabb",
+      "status" : "broken",
+      "statusDetails" : "accessToken cannot be null",
+      "time" : {
+        "start" : 1760350304786,
+        "stop" : 1760350304797,
+        "duration" : 11
+      }
+    }, {
+      "uid" : "52dec8887f6e5b92",
+      "status" : "broken",
+      "statusDetails" : "accessToken cannot be null",
+      "time" : {
+        "start" : 1760122904393,
+        "stop" : 1760122904409,
+        "duration" : 16
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "397430ca2a812f45.json",
+  "parameterValues" : [ ]
+}

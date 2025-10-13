@@ -1,0 +1,138 @@
+{
+  "uid" : "2e00fc192d9dced1",
+  "name" : "Create order without authorization",
+  "fullName" : "ru.yandex.praktikum.order.OrderCreateTest.orderCreateWithoutAuthorization",
+  "historyId" : "b7d0bf1bc2b62316e85d3ef9fab39740",
+  "time" : {
+    "start" : 1760351268930,
+    "stop" : 1760351269331,
+    "duration" : 401
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Send GET request to /api/ingredients",
+      "time" : {
+        "start" : 1760351268932,
+        "stop" : 1760351269115,
+        "duration" : 183
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : false,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send POST request to /api/orders",
+      "time" : {
+        "start" : 1760351269130,
+        "stop" : 1760351269315,
+        "duration" : 185
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "order",
+        "value" : "Order(ingredients=[61c0c5a71d1f82001bdaaa6d, 61c0c5a71d1f82001bdaaa6e, 61c0c5a71d1f82001bdaaa6d])"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "e41262c5d1734d0d",
+      "name" : "Email : ",
+      "source" : "e41262c5d1734d0d.txt",
+      "type" : "text/plain",
+      "size" : 18
+    }, {
+      "uid" : "99f0452af03eb21a",
+      "name" : "Password : ",
+      "source" : "99f0452af03eb21a.txt",
+      "type" : "text/plain",
+      "size" : 8
+    }, {
+      "uid" : "7f06be5632f4ae4b",
+      "name" : "Name : ",
+      "source" : "7f06be5632f4ae4b.txt",
+      "type" : "text/plain",
+      "size" : 8
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 3,
+    "hasContent" : true,
+    "stepsCount" : 2
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.yandex.praktikum.order"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.yandex.praktikum.order.OrderCreateTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "orderCreateWithoutAuthorization"
+  }, {
+    "name" : "suite",
+    "value" : "ru.yandex.praktikum.order.OrderCreateTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-62ITVCT"
+  }, {
+    "name" : "thread",
+    "value" : "2440@DESKTOP-62ITVCT.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "epic",
+    "value" : "Create order"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "859d2339038b6dc7",
+      "status" : "broken",
+      "statusDetails" : "stellarburgers.nomoreparties.site",
+      "time" : {
+        "start" : 1760350304509,
+        "stop" : 1760350304525,
+        "duration" : 16
+      }
+    }, {
+      "uid" : "e5341717a143567b",
+      "status" : "broken",
+      "statusDetails" : "stellarburgers.nomoreparties.site",
+      "time" : {
+        "start" : 1760122904033,
+        "stop" : 1760122904054,
+        "duration" : 21
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "2e00fc192d9dced1.json",
+  "parameterValues" : [ ]
+}

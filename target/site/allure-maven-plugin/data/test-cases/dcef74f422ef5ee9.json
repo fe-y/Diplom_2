@@ -1,0 +1,162 @@
+{
+  "uid" : "dcef74f422ef5ee9",
+  "name" : "User login by valid credentials",
+  "fullName" : "ru.yandex.praktikum.user.UserLoginLogoutTest.userLoginByValidCredentials",
+  "historyId" : "73a74e99affbc2b800b54a6d369140f9",
+  "time" : {
+    "start" : 1760351279069,
+    "stop" : 1760351280338,
+    "duration" : 1269
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Send POST request to /api/auth/register",
+      "time" : {
+        "start" : 1760351279070,
+        "stop" : 1760351279347,
+        "duration" : 277
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "User(email=pvramwkb@yandex.ru, password=tfIEJRnB, name=PVrAmWkB)"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send POST request to /api/auth/login",
+      "time" : {
+        "start" : 1760351279354,
+        "stop" : 1760351279632,
+        "duration" : 278
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "User(email=pvramwkb@yandex.ru, password=tfIEJRnB, name=PVrAmWkB)"
+      }, {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZWNkNDMwODJkN2VkMDAxYzUyZjc2NyIsImlhdCI6MTc2MDM1MTI4MCwiZXhwIjoxNzYwMzUyNDgwfQ.W4oPUh22kcncjKVFAa4e5IWHVs0PMkTtaECBLTduRM0"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    }, {
+      "name" : "Send DELETE request to /api/auth/user",
+      "time" : {
+        "start" : 1760351279637,
+        "stop" : 1760351280338,
+        "duration" : 701
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4ZWNkNDMwODJkN2VkMDAxYzUyZjc2NyIsImlhdCI6MTc2MDM1MTI4MCwiZXhwIjoxNzYwMzUyNDgwfQ.W4oPUh22kcncjKVFAa4e5IWHVs0PMkTtaECBLTduRM0"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "hasContent" : true,
+      "stepsCount" : 0
+    } ],
+    "attachments" : [ {
+      "uid" : "88bad461b6cca128",
+      "name" : "Email : ",
+      "source" : "88bad461b6cca128.txt",
+      "type" : "text/plain",
+      "size" : 18
+    }, {
+      "uid" : "594a12c34fb6282a",
+      "name" : "Password : ",
+      "source" : "594a12c34fb6282a.txt",
+      "type" : "text/plain",
+      "size" : 8
+    }, {
+      "uid" : "ee55431df2ce74bb",
+      "name" : "Name : ",
+      "source" : "ee55431df2ce74bb.txt",
+      "type" : "text/plain",
+      "size" : 8
+    } ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 3,
+    "hasContent" : true,
+    "stepsCount" : 3
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "ru.yandex.praktikum.user"
+  }, {
+    "name" : "testClass",
+    "value" : "ru.yandex.praktikum.user.UserLoginLogoutTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "userLoginByValidCredentials"
+  }, {
+    "name" : "suite",
+    "value" : "ru.yandex.praktikum.user.UserLoginLogoutTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-62ITVCT"
+  }, {
+    "name" : "thread",
+    "value" : "2440@DESKTOP-62ITVCT.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "epic",
+    "value" : "Login and logout user"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "90b63a472ecb7243",
+      "status" : "broken",
+      "statusDetails" : "accessToken cannot be null",
+      "time" : {
+        "start" : 1760350304761,
+        "stop" : 1760350304770,
+        "duration" : 9
+      }
+    }, {
+      "uid" : "c51a9160a83b36ba",
+      "status" : "broken",
+      "statusDetails" : "accessToken cannot be null",
+      "time" : {
+        "start" : 1760122904356,
+        "stop" : 1760122904367,
+        "duration" : 11
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "dcef74f422ef5ee9.json",
+  "parameterValues" : [ ]
+}

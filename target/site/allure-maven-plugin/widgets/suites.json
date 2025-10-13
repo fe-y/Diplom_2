@@ -1,0 +1,81 @@
+{
+  "total" : 7,
+  "items" : [ {
+    "uid" : "78cf81bbe4c81077b061abfbe304d9d1",
+    "name" : "ru.yandex.praktikum.user.UserCreateTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 5,
+      "unknown" : 0,
+      "total" : 5
+    }
+  }, {
+    "uid" : "973a1764e79715e62326a01a934121b5",
+    "name" : "ru.yandex.praktikum.order.OrderCreateTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 4,
+      "unknown" : 0,
+      "total" : 4
+    }
+  }, {
+    "uid" : "ac912782cffdbe2de0b2e69ccd843df1",
+    "name" : "ru.yandex.praktikum.user.UserLoginLogoutTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 4,
+      "unknown" : 0,
+      "total" : 4
+    }
+  }, {
+    "uid" : "b8af44c59739a9b9b4bc0c66711ef2c1",
+    "name" : "ru.yandex.praktikum.order.OrderGetTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 2,
+      "unknown" : 0,
+      "total" : 2
+    }
+  }, {
+    "uid" : "5c2c13d509d6ac1b9646e400cf5b4ffb",
+    "name" : "ru.yandex.praktikum.user.UserUpdateTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 2,
+      "unknown" : 0,
+      "total" : 2
+    }
+  }, {
+    "uid" : "bee7ebf82ae62801432d0a2795369021",
+    "name" : "ru.yandex.praktikum.user.UserDeleteTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  }, {
+    "uid" : "594d991bd582da9d3a354ddf353fb14d",
+    "name" : "ru.yandex.praktikum.user.UserGetTest",
+    "statistic" : {
+      "failed" : 0,
+      "broken" : 0,
+      "skipped" : 0,
+      "passed" : 1,
+      "unknown" : 0,
+      "total" : 1
+    }
+  } ]
+}
