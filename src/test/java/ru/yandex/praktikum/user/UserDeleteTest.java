@@ -12,6 +12,7 @@ import io.restassured.response.ValidatableResponse;
 import static org.apache.http.HttpStatus.SC_ACCEPTED;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.*;
+import io.qameta.allure.Description;
 
 @Epic("Delete user")
 public class UserDeleteTest {
@@ -27,6 +28,7 @@ public class UserDeleteTest {
 
     @Test
     @DisplayName("User delete by valid credentials")
+    @Description("Удаление пользователя с валидным accessToken. Проверяется, что user успешно удалён.")
     public void userDeleteByValidCredentials() {
         ValidatableResponse response = userClient.createUser(user);
         String accessToken = response.extract().path("accessToken");

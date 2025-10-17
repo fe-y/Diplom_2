@@ -3,7 +3,9 @@ package ru.yandex.praktikum.order;
 import java.util.List;
 import org.junit.Test;
 import org.junit.Before;
+import org.junit.After;
 import io.qameta.allure.Epic;
+import io.qameta.allure.Description;
 import io.qameta.allure.junit4.DisplayName;
 import ru.yandex.praktikum.entity.User;
 import ru.yandex.praktikum.entity.Order;
@@ -19,9 +21,12 @@ import static org.hamcrest.Matchers.notNullValue;
 
 @Epic("Create order")
 public class OrderCreateTest {
+
     private static final String MESSAGE_BAD_REQUEST = "Ingredient ids must be provided";
+
     private ValidatableResponse response;
     private User user;
+    private String accessToken;
     private Order order;
     private UserClient userClient;
     private OrderClient orderClient;
@@ -32,21 +37,28 @@ public class OrderCreateTest {
         order = new Order();
         userClient = new UserClient();
         orderClient = new OrderClient();
+        // создаём пользователя и сохраняем токен
+        response = userClient.createUser(user);
+        accessToken = response.extract().path("accessToken");
+    }
+
+    @After
+    public void tearDown() {
+        if (accessToken != null) {
+            userClient.deleteUser(StringUtils.substringAfter(accessToken, " "));
+        }
     }
 
     @Test
     @DisplayName("Create order by authorization")
+    @Description("Создание заказа с авторизацией пользователя. Проверяется, что заказ успешно создан, получен номер и id заказа.")
     public void orderCreateByAuthorization() {
         fillListIngredients();
-        response = userClient.createUser(user);
-        String accessToken = response.extract().path("accessToken");
-        response = userClient.loginUser(user, accessToken);
         response = orderClient.createOrderByAuthorization(order, accessToken);
         int statusCode = response.extract().statusCode();
         boolean isCreate = response.extract().path("success");
         int orderNumber = response.extract().path("order.number");
         String orderId = response.extract().path("order._id");
-        response = userClient.deleteUser(StringUtils.substringAfter(accessToken, " "));
 
         assertThat("Code not equal", statusCode, equalTo(SC_OK));
         assertThat("Order is create incorrect", isCreate, equalTo(true));
@@ -56,6 +68,7 @@ public class OrderCreateTest {
 
     @Test
     @DisplayName("Create order without authorization")
+    @Description("Создание заказа без авторизации пользователя. Проверяется, что заказ успешно создан и получен номер заказа.")
     public void orderCreateWithoutAuthorization() {
         fillListIngredients();
         response = orderClient.createOrderWithoutAuthorization(order);
@@ -69,9 +82,11 @@ public class OrderCreateTest {
     }
 
     @Test
-    @DisplayName("Create order without authorization and ingredients")
-    public void orderCreateWithoutAuthorizationAndIngredients() {
-        response = orderClient.createOrderWithoutAuthorization(order);
+    @DisplayName("Create order with authorization but without ingredients")
+    @Description("Создание заказа с авторизацией, но без указания ингредиентов. Ожидается ошибка Bad Request и success=false.")
+    public void orderCreateWithAuthorizationAndWithoutIngredients() {
+        order.getIngredients().clear();
+        response = orderClient.createOrderByAuthorization(order, accessToken);
         int statusCode = response.extract().statusCode();
         String message = response.extract().path("message");
         boolean isCreate = response.extract().path("success");
@@ -82,25 +97,27 @@ public class OrderCreateTest {
     }
 
     @Test
-    @DisplayName("Create order without authorization and change hash ingredient")
-    public void orderCreateWithoutAuthorizationAndChangeHashIngredient() {
+    @DisplayName("Create order with authorization and change hash ingredient")
+    @Description("Создание заказа с авторизацией и изменённым идентификатором ингредиента. Ожидается ошибка Internal Server Error.")
+    public void orderCreateWithAuthorizationAndChangeHashIngredient() {
         response = orderClient.getAllIngredients();
         List<String> list = response.extract().path("data._id");
         List<String> ingredients = order.getIngredients();
         ingredients.add(list.get(0));
         ingredients.add(list.get(5).replaceAll("a", "l"));
         ingredients.add(list.get(0));
-        response = orderClient.createOrderWithoutAuthorization(order);
+
+        response = orderClient.createOrderByAuthorization(order, accessToken);
         int statusCode = response.extract().statusCode();
 
         assertThat("Code not equal", statusCode, equalTo(SC_INTERNAL_SERVER_ERROR));
-
     }
 
     private void fillListIngredients() {
         response = orderClient.getAllIngredients();
         List<String> list = response.extract().path("data._id");
         List<String> ingredients = order.getIngredients();
+        ingredients.clear();
         ingredients.add(list.get(0));
         ingredients.add(list.get(5));
         ingredients.add(list.get(0));

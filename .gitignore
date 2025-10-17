@@ -2,11 +2,17 @@
 .idea/
 
 
+/.idea/
+/*.iml
+
+
+/logs/
+
+
 .allure/
 
-
-!target/site/allure-maven-plugin/
-!target/site/allure-maven-plugin/**
+/target/*
+!/target/allure-results/
 
 .classpath
 .project

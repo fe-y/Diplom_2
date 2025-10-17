@@ -14,6 +14,7 @@ import static org.apache.http.HttpStatus.SC_OK;
 import static org.apache.http.HttpStatus.SC_UNAUTHORIZED;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
+import io.qameta.allure.Description;
 
 @Epic("Update user")
 public class UserUpdateTest {
@@ -36,6 +37,7 @@ public class UserUpdateTest {
 
     @Test
     @DisplayName("Update user by authorization")
+    @Description("Обновление данных пользователя с валидным accessToken. Проверяется, что данные успешно обновлены.")
     public void updateUserByAuthorization() {
         response = userClient.createUser(user);
         accessToken = response.extract().path("accessToken");
@@ -50,6 +52,7 @@ public class UserUpdateTest {
 
     @Test
     @DisplayName("Update user without authorization")
+    @Description("Обновление данных пользователя без авторизации. Ожидается ошибка Unauthorized.")
     public void updateUserWithoutAuthorization() {
         response = userClient.createUser(user);
         accessToken = response.extract().path("accessToken");

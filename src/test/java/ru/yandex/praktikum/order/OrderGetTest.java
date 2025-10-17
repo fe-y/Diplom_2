@@ -11,6 +11,7 @@ import io.restassured.response.ValidatableResponse;
 import static org.apache.http.HttpStatus.SC_OK;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
+import io.qameta.allure.Description;
 
 @Epic("Get order and ingredients")
 public class OrderGetTest {
@@ -27,6 +28,7 @@ public class OrderGetTest {
 
     @Test
     @DisplayName("Get all ingredients")
+    @Description("Получение всех ингредиентов. Проверяется, что запрос успешен и success=true.")
     public void getAllIngredients() {
         response = orderClient.getAllIngredients();
         int statusCode = response.extract().statusCode();
@@ -38,6 +40,7 @@ public class OrderGetTest {
 
     @Test
     @DisplayName("Get all orders")
+    @Description("Получение всех заказов. Проверяется, что запрос успешен и success=true.")
     public void getAllOrders() {
         response = orderClient.createOrderWithoutAuthorization(order);
         response = orderClient.getAllOrders();

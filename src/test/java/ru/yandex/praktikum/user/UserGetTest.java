@@ -13,6 +13,7 @@ import io.restassured.response.ValidatableResponse;
 import static org.apache.http.HttpStatus.SC_OK;
 import static org.hamcrest.MatcherAssert.assertThat;
 import static org.hamcrest.Matchers.equalTo;
+import io.qameta.allure.Description;
 
 @Epic("Get user")
 public class UserGetTest {
@@ -33,6 +34,7 @@ public class UserGetTest {
 
     @Test
     @DisplayName("Get user by valid credentials")
+    @Description("Получение пользователя с валидным accessToken. Проверяется корректность email и name.")
     public void userGetByValidCredentials() {
         ValidatableResponse response = userClient.createUser(user);
         accessToken = response.extract().path("accessToken");
